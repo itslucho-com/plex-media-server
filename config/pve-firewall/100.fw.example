@@ -1,0 +1,10 @@
+# /etc/pve/firewall/100.fw  (container 100) - written by the web UI; shown as an example
+[OPTIONS]
+enable: 1
+policy_in: DROP
+
+[RULES]
+IN ACCEPT -p tcp -dport 26845 -log nolog # SSH (example port)
+IN ACCEPT -p tcp -dport 80 -log nolog # HTTP -> HTTPS (nginx)
+IN ACCEPT -p tcp -dport 443 -log nolog # HTTPS (nginx -> Plex)
+IN ACCEPT -p tcp -dport 32400 -log nolog # Plex (local apps, Apple TV)
