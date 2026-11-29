@@ -2,8 +2,8 @@
 
 Plex Media Server in a Proxmox VE 9 container (LXC): hardened container, container firewall, nginx with a wildcard certificate, first library and Apple TV. **Homelab From Scratch #3.**
 
-- 🎬 Video: *coming soon* (YouTube, in Spanish with an English audio track)
-- 📖 Written guide: *coming soon* on [itslucho.com](https://www.itslucho.com)
+- 🎬 Video: https://www.youtube.com/watch?v=VMo1tXNqU7c (YouTube, in Spanish with an English audio track)
+- 📖 Written guide: https://www.itslucho.com/writing/plex-on-proxmox/
 
 ## The series
 
